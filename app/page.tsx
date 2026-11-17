@@ -14,21 +14,22 @@ export default function Home() {
         <p>Welcome to the app</p>
 
         <Image
-          src="https://task-2.b-cdn.net/img-1.png"
+          src="https://res.cloudinary.com/b4tnlxer/image/upload/v1792154068/img-1.png"
           width={200}
           height={200}
           alt="Picture of BSD Daemon"
+          priority
         />
 
         <Image
-          src="https://task-2.b-cdn.net/img-2.png"
+          src="https://res.cloudinary.com/b4tnlxer/image/upload/v1792154068/img-2.png"
           width={200}
           height={200}
           alt="Picture of Tux Mascot"
         />
 
         <Image
-          src="https://task-2.b-cdn.net/img-3.png"
+          src="https://res.cloudinary.com/b4tnlxer/image/upload/v1792154068/img-3.png"
           width={200}
           height={200}
           alt="Picture of GNU Project"

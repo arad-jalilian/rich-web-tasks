@@ -1,4 +1,3 @@
-// app/page.tsx
 export default function Home() {
   return (
     <section className="page">
@@ -16,7 +15,7 @@ export default function Home() {
       
        <div className="card">
         <h2>Hmmm</h2>
-        <p>We should probably login.</p>
+        <p>You should log in.</p>
       </div>
       
     </section>

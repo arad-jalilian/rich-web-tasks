@@ -5,10 +5,18 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "task-2.b-cdn.net",
+        hostname: "res.cloudinary.com",
       },
     ],
   },
+  experimental: {
+    serverActions: {
+      allowedOrigins: [
+        "localhost:3000",
+        "*.app.github.dev",
+      ],
+    },
+  },
 };
 
-module.exports = nextConfig;
+export default nextConfig;
