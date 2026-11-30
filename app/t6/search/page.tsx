@@ -4,7 +4,7 @@ export default function Home() {
       <p className="eyebrow"></p>
       <h1>Home</h1>
       <p className="description">
-        
+       
       </p>
 
       <div className="card">
